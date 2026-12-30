@@ -49,6 +49,9 @@ void HandleRecursiveTree(std::filesystem::path currentPath, std::vector<bool> pr
         /* Print previous tab lines of tree */
         for (int r = 0; r < recursion; ++r)
         {
+            if (r != 0)
+                std::cout << " ";
+
             if (r == recursion - 1)
             {
                 /* Current tab */
