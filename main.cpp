@@ -1,7 +1,6 @@
 #include <iostream>
 #include <filesystem>
 #include <vector>
-#include <iterator>
 #ifdef _WIN32
 #include <windows.h>
 #endif
